@@ -1,0 +1,44 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+authors="${mod_authors}"
+description="${mod_description}"
+
+[[mods]]
+modId="squonk_forestry_compat"
+version="${mod_version}"
+displayName="${mod_name}"
+
+
+[[dependencies.squonk_forestry_compat]]
+modId="forge"
+# The modid of the dependency
+# Does this dependency have to exist
+mandatory=true
+# The version range of the dependency
+versionRange="${forge_version_range}"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.squonk_forestry_compat]]
+modId="minecraft"
+mandatory=true
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"
+
+# Your Primary Dependency
+[[dependencies.squonk_forestry_compat]]
+modId="forestry"
+mandatory=true
+versionRange="[1.20.1,)"
+ordering="AFTER"
+side="BOTH"
+
+# Your Second Dependency
+[[dependencies.squonk_forestry_compat]]
+modId="immersiveengineering"
+mandatory=true
+versionRange="[1.20.1-10.1.0-171,)"
+ordering="AFTER"
+side="BOTH"
